@@ -8,3 +8,4 @@ testfiles/success/*
 pdfsign
 certs/*
 tmp/
+.worktrees/
